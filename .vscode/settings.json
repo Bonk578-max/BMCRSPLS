@@ -1,0 +1,5 @@
+{
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "RPSLSApi/bin/Release/net9.0/publish",
+    "liveServer.settings.port": 5501
+}

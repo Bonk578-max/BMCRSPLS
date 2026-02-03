@@ -1,0 +1,79 @@
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/appsettings.Development.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/appsettings.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.staticwebassets.endpoints.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.deps.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.runtimeconfig.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.pdb
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.csproj.AssemblyReference.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.AssemblyInfoInputs.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.AssemblyInfo.cs
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.csproj.CoreCompileInputs.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.MvcApplicationPartsAssemblyInfo.cs
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.MvcApplicationPartsAssemblyInfo.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.sourcelink.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/scopedcss/bundle/RPSLSApi.styles.css
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/staticwebassets.build.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/staticwebassets.development.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.csproj.Up2Date
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/refint/RPSLSApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.pdb
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.genruntimeconfig.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSChallenge/RPSLSApi/obj/Debug/net9.0/ref/RPSLSApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/refint/RPSLSApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/appsettings.Development.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/appsettings.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.staticwebassets.endpoints.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.deps.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.runtimeconfig.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/RPSLSApi.pdb
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/ref/RPSLSApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.csproj.AssemblyReference.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.AssemblyInfoInputs.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.AssemblyInfo.cs
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.csproj.CoreCompileInputs.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.MvcApplicationPartsAssemblyInfo.cs
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.MvcApplicationPartsAssemblyInfo.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.sourcelink.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/scopedcss/bundle/RPSLSApi.styles.css
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/staticwebassets.build.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/staticwebassets.development.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.csproj.Up2Date
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.dll
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.pdb
+/Users/brandonestrada/Documents/Code Stack Academy/Level 2/Level 2 Homework Folder/EstradaBRPSLSPrototypeChallenge/RPSLSApi/obj/Debug/net9.0/RPSLSApi.genruntimeconfig.cache
+C:\Users\mbryc\Downloads\EstradaBRPSLSChallenge\RPSLSApi\bin\Debug\net9.0\RPSLSApi.exe
+C:\Users\mbryc\Downloads\EstradaBRPSLSChallenge\RPSLSApi\bin\Debug\net9.0\RPSLSApi.dll
+C:\Users\mbryc\Downloads\EstradaBRPSLSChallenge\RPSLSApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\mbryc\Downloads\EstradaBRPSLSChallenge\RPSLSApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\mbryc\Downloads\EstradaBRPSLSChallenge\RPSLSApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\mbryc\Downloads\EstradaBRPSLSChallenge\RPSLSApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\mbryc\Downloads\EstradaBRPSLSChallenge\RPSLSApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
